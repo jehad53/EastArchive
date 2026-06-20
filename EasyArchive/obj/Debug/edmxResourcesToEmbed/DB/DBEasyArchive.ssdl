@@ -1,0 +1,194 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="EasyArchiveModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="Archive">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="IdUser" Type="int" />
+    <Property Name="UserName" Type="nvarchar" MaxLength="50" />
+    <Property Name="UserDept" Type="nvarchar" MaxLength="50" />
+    <Property Name="ArchiveName" Type="nvarchar" MaxLength="50" />
+    <Property Name="ArchiveDescription" Type="nvarchar(max)" />
+    <Property Name="AddDate" Type="datetime" StoreGeneratedPattern="Computed" />
+  </EntityType>
+  <EntityType Name="ArchiveFiles">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ArchiveId" Type="int" />
+    <Property Name="ArchiveDept" Type="nvarchar" MaxLength="50" />
+    <Property Name="ArchiveTitle" Type="nvarchar(max)" />
+    <Property Name="ArchiveNum" Type="nvarchar" MaxLength="50" />
+    <Property Name="ArchiveDate" Type="datetime" />
+    <Property Name="ArchiveSender" Type="nvarchar" MaxLength="50" />
+    <Property Name="ArchiveReciver" Type="nvarchar" MaxLength="50" />
+    <Property Name="ArchiveDetailes" Type="nvarchar(max)" />
+  </EntityType>
+  <EntityType Name="Departments">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="DepartmentName" Type="nvarchar" MaxLength="150" Nullable="false" />
+    <Property Name="Detailes" Type="nvarchar(max)" />
+    <Property Name="CreateDate" Type="datetime" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6002: The table/view 'EasyArchive.dbo.DocFiles' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+  <EntityType Name="DocFiles">
+    <Key>
+      <PropertyRef Name="IDFile" />
+      <PropertyRef Name="FileName" />
+      <PropertyRef Name="IDArchiveFile" />
+    </Key>
+    <Property Name="IDFile" Type="int" Nullable="false" />
+    <Property Name="FileName" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="FilePath" Type="varbinary(max)" />
+    <Property Name="FileExten" Type="nvarchar" MaxLength="50" />
+    <Property Name="FileSize" Type="float" />
+    <Property Name="AddDate" Type="datetime" />
+    <Property Name="IDArchiveFile" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="sysdiagrams">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="principal_id" Type="int" Nullable="false" />
+    <Property Name="diagram_id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="version" Type="int" />
+    <Property Name="definition" Type="varbinary(max)" />
+  </EntityType>
+  <EntityType Name="Users">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="DptId" Type="int" Nullable="false" />
+    <Property Name="FullName" Type="nvarchar" MaxLength="50" />
+    <Property Name="UserName" Type="nvarchar" MaxLength="50" />
+    <Property Name="UserPass" Type="nvarchar" MaxLength="50" />
+    <Property Name="DeptName" Type="nvarchar" MaxLength="50" />
+    <Property Name="UserRole" Type="nvarchar" MaxLength="50" />
+    <Property Name="AddDate" Type="datetime" StoreGeneratedPattern="Computed" />
+  </EntityType>
+  <Association Name="FK_Archive_Users">
+    <End Role="Users" Type="Self.Users" Multiplicity="0..1" />
+    <End Role="Archive" Type="Self.Archive" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Users">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Archive">
+        <PropertyRef Name="IdUser" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ArchiveFiles_Archive">
+    <End Role="Archive" Type="Self.Archive" Multiplicity="0..1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="ArchiveFiles" Type="Self.ArchiveFiles" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Archive">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="ArchiveFiles">
+        <PropertyRef Name="ArchiveId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DocFiles_ArchiveFiles">
+    <End Role="ArchiveFiles" Type="Self.ArchiveFiles" Multiplicity="1" />
+    <End Role="DocFiles" Type="Self.DocFiles" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ArchiveFiles">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="DocFiles">
+        <PropertyRef Name="IDArchiveFile" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Users_Departments">
+    <End Role="Departments" Type="Self.Departments" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="Users" Type="Self.Users" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Departments">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Users">
+        <PropertyRef Name="DptId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Function Name="fn_diagramobjects" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="true" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" ReturnType="int" />
+  <Function Name="sp_alterdiagram" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
+    <Parameter Name="owner_id" Type="int" Mode="In" />
+    <Parameter Name="version" Type="int" Mode="In" />
+    <Parameter Name="definition" Type="varbinary(max)" Mode="In" />
+  </Function>
+  <Function Name="sp_creatediagram" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
+    <Parameter Name="owner_id" Type="int" Mode="In" />
+    <Parameter Name="version" Type="int" Mode="In" />
+    <Parameter Name="definition" Type="varbinary(max)" Mode="In" />
+  </Function>
+  <Function Name="sp_dropdiagram" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
+    <Parameter Name="owner_id" Type="int" Mode="In" />
+  </Function>
+  <Function Name="sp_helpdiagramdefinition" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
+    <Parameter Name="owner_id" Type="int" Mode="In" />
+  </Function>
+  <Function Name="sp_helpdiagrams" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
+    <Parameter Name="owner_id" Type="int" Mode="In" />
+  </Function>
+  <Function Name="sp_renamediagram" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
+    <Parameter Name="owner_id" Type="int" Mode="In" />
+    <Parameter Name="new_diagramname" Type="nvarchar" Mode="In" />
+  </Function>
+  <Function Name="sp_upgraddiagrams" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <EntityContainer Name="EasyArchiveModelStoreContainer">
+    <EntitySet Name="Archive" EntityType="Self.Archive" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="ArchiveFiles" EntityType="Self.ArchiveFiles" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Departments" EntityType="Self.Departments" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Users" EntityType="Self.Users" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DocFiles" EntityType="Self.DocFiles" store:Type="Tables" store:Schema="dbo">
+      <DefiningQuery>SELECT 
+    [DocFiles].[IDFile] AS [IDFile], 
+    [DocFiles].[FileName] AS [FileName], 
+    [DocFiles].[FilePath] AS [FilePath], 
+    [DocFiles].[FileExten] AS [FileExten], 
+    [DocFiles].[FileSize] AS [FileSize], 
+    [DocFiles].[AddDate] AS [AddDate], 
+    [DocFiles].[IDArchiveFile] AS [IDArchiveFile]
+    FROM [dbo].[DocFiles] AS [DocFiles]</DefiningQuery>
+    </EntitySet>
+    <AssociationSet Name="FK_Archive_Users" Association="Self.FK_Archive_Users">
+      <End Role="Users" EntitySet="Users" />
+      <End Role="Archive" EntitySet="Archive" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ArchiveFiles_Archive" Association="Self.FK_ArchiveFiles_Archive">
+      <End Role="Archive" EntitySet="Archive" />
+      <End Role="ArchiveFiles" EntitySet="ArchiveFiles" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DocFiles_ArchiveFiles" Association="Self.FK_DocFiles_ArchiveFiles">
+      <End Role="ArchiveFiles" EntitySet="ArchiveFiles" />
+      <End Role="DocFiles" EntitySet="DocFiles" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Users_Departments" Association="Self.FK_Users_Departments">
+      <End Role="Departments" EntitySet="Departments" />
+      <End Role="Users" EntitySet="Users" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

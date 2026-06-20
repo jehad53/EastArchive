@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{2A35B5DE-9053-4734-84A8-CF04F2A74061}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>EasyArchive</RootNamespace>
+    <AssemblyName>EasyArchive</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Guna.UI2, Version=2.0.4.7, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>..\packages\Guna.UI2.WinForms.2.0.4.7\lib\net48\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AddPage\FrmAddArchive.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddPage\FrmAddArchive.Designer.cs">
+      <DependentUpon>FrmAddArchive.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AddPage\FrmAddDepartment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddPage\FrmAddDepartment.Designer.cs">
+      <DependentUpon>FrmAddDepartment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AddPage\FrmAddFile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddPage\FrmAddFile.Designer.cs">
+      <DependentUpon>FrmAddFile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AddPage\FrmUsers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddPage\FrmUsers.Designer.cs">
+      <DependentUpon>FrmUsers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DB\Archive.cs">
+      <DependentUpon>DBEasyArchive.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DB\ArchiveFile.cs">
+      <DependentUpon>DBEasyArchive.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DB\DBEasyArchive.Context.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DBEasyArchive.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DB\DBEasyArchive.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DBEasyArchive.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DB\DBEasyArchive.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DBEasyArchive.edmx</DependentUpon>
+    </Compile>
+    <Compile Include="DB\Department.cs">
+      <DependentUpon>DBEasyArchive.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DB\DocFile.cs">
+      <DependentUpon>DBEasyArchive.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DB\sp_helpdiagramdefinition_Result.cs">
+      <DependentUpon>DBEasyArchive.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DB\sp_helpdiagrams_Result.cs">
+      <DependentUpon>DBEasyArchive.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DB\sysdiagram.cs">
+      <DependentUpon>DBEasyArchive.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DB\User.cs">
+      <DependentUpon>DBEasyArchive.tt</DependentUpon>
+    </Compile>
+    <Compile Include="EasyArchiveDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>EasyArchiveDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="EasyArchiveDataSet1.cs">
+      <DependentUpon>EasyArchiveDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="EasyArchiveDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>EasyArchiveDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="FrmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmLogin.Designer.cs">
+      <DependentUpon>FrmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmMain.Designer.cs">
+      <DependentUpon>FrmMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Messages\FrmAlert.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Messages\FrmAlert.Designer.cs">
+      <DependentUpon>FrmAlert.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Messages\FrmSuccessful.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Messages\FrmSuccessful.Designer.cs">
+      <DependentUpon>FrmSuccessful.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Messages\FrmWaiting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Messages\FrmWaiting.Designer.cs">
+      <DependentUpon>FrmWaiting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\ArchiveCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Pages\ArchiveCard.Designer.cs">
+      <DependentUpon>ArchiveCard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\UCArchive.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Pages\UCArchive.Designer.cs">
+      <DependentUpon>UCArchive.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\UCDashboard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Pages\UCDashboard.Designer.cs">
+      <DependentUpon>UCDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\UCManagmentFiles.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Pages\UCManagmentFiles.Designer.cs">
+      <DependentUpon>UCManagmentFiles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\UCUser.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Pages\UCUser.Designer.cs">
+      <DependentUpon>UCUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\UCDepartment.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Pages\UCDepartment.Designer.cs">
+      <DependentUpon>UCDepartment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="AddPage\FrmAddArchive.resx">
+      <DependentUpon>FrmAddArchive.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddPage\FrmAddDepartment.resx">
+      <DependentUpon>FrmAddDepartment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddPage\FrmAddFile.resx">
+      <DependentUpon>FrmAddFile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddPage\FrmUsers.resx">
+      <DependentUpon>FrmUsers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmLogin.resx">
+      <DependentUpon>FrmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMain.resx">
+      <DependentUpon>FrmMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Messages\FrmAlert.resx">
+      <DependentUpon>FrmAlert.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Messages\FrmSuccessful.resx">
+      <DependentUpon>FrmSuccessful.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Messages\FrmWaiting.resx">
+      <DependentUpon>FrmWaiting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\ArchiveCard.resx">
+      <DependentUpon>ArchiveCard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\UCArchive.resx">
+      <DependentUpon>UCArchive.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\UCDashboard.resx">
+      <DependentUpon>UCDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\UCManagmentFiles.resx">
+      <DependentUpon>UCManagmentFiles.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\UCUser.resx">
+      <DependentUpon>UCUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\UCDepartment.resx">
+      <DependentUpon>UCDepartment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EntityDeploy Include="DB\DBEasyArchive.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>DBEasyArchive.Designer.cs</LastGenOutput>
+    </EntityDeploy>
+    <None Include="DB\DBEasyArchive.edmx.diagram">
+      <DependentUpon>DBEasyArchive.edmx</DependentUpon>
+    </None>
+    <None Include="EasyArchiveDataSet.xsc">
+      <DependentUpon>EasyArchiveDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="EasyArchiveDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>EasyArchiveDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="EasyArchiveDataSet.xss">
+      <DependentUpon>EasyArchiveDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="EasyArchiveDataSet1.xsc">
+      <DependentUpon>EasyArchiveDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="EasyArchiveDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>EasyArchiveDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="EasyArchiveDataSet1.xss">
+      <DependentUpon>EasyArchiveDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="BL\" />
+    <Folder Include="PL\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bell.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\question-mark.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\man.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folders.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logout.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\networking.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\archive.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\settings.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\group.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\settings1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\archive1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\networking1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add %281%291.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logout1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folders1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\man1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\question-mark1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bell1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\group1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\log-file.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="DB\DBEasyArchive.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>DBEasyArchive.edmx</DependentUpon>
+      <LastGenOutput>DBEasyArchive.Context.cs</LastGenOutput>
+    </Content>
+    <Content Include="DB\DBEasyArchive.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>DBEasyArchive.edmx</DependentUpon>
+      <LastGenOutput>DBEasyArchive.cs</LastGenOutput>
+    </Content>
+    <None Include="Resources\login.png" />
+    <None Include="Resources\padlock.png" />
+    <None Include="Resources\user.png" />
+    <None Include="Resources\diskette.png" />
+    <None Include="Resources\exclamation.png" />
+    <None Include="Resources\user-account1.png" />
+    <None Include="Resources\user-account.png" />
+    <None Include="Resources\4fRUwKSPfm.gif" />
+    <None Include="Resources\original-97da5e0d6ce483be7607834bac4a1db8.gif" />
+    <None Include="Resources\48a293976e2c10478e2eebf754ee8d25.gif" />
+    <None Include="Resources\original-859de496c375dd96b98b137a1ccde3b0.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.targets'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" />
+</Project>

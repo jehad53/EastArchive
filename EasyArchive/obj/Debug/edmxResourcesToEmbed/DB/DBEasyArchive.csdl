@@ -1,0 +1,200 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="EasyArchiveModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="Department">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="DepartmentName" Type="String" MaxLength="150" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Detailes" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="CreateDate" Type="DateTime" Precision="3" />
+    <NavigationProperty Name="Users" Relationship="EasyArchiveModel.FK_Users_Departments" FromRole="Department" ToRole="User" />
+  </EntityType>
+  <EntityContainer Name="EasyArchiveEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="Departments" EntityType="Self.Department" />
+    <EntitySet Name="Users" EntityType="EasyArchiveModel.User" />
+    <AssociationSet Name="FK_Users_Departments" Association="EasyArchiveModel.FK_Users_Departments">
+      <End Role="Department" EntitySet="Departments" />
+      <End Role="User" EntitySet="Users" />
+    </AssociationSet>
+    <EntitySet Name="Archives" EntityType="EasyArchiveModel.Archive" />
+    <AssociationSet Name="FK_Archive_Users" Association="EasyArchiveModel.FK_Archive_Users">
+      <End Role="User" EntitySet="Users" />
+      <End Role="Archive" EntitySet="Archives" />
+    </AssociationSet>
+    <EntitySet Name="ArchiveFiles" EntityType="EasyArchiveModel.ArchiveFile" />
+    <AssociationSet Name="FK_ArchiveFiles_Archive" Association="EasyArchiveModel.FK_ArchiveFiles_Archive">
+      <End Role="Archive" EntitySet="Archives" />
+      <End Role="ArchiveFile" EntitySet="ArchiveFiles" />
+    </AssociationSet>
+    <EntitySet Name="sysdiagrams" EntityType="EasyArchiveModel.sysdiagram" />
+    <FunctionImport Name="sp_alterdiagram">
+      <Parameter Name="diagramname" Mode="In" Type="String" />
+      <Parameter Name="owner_id" Mode="In" Type="Int32" />
+      <Parameter Name="version" Mode="In" Type="Int32" />
+      <Parameter Name="definition" Mode="In" Type="Binary" />
+    </FunctionImport>
+    <FunctionImport Name="sp_creatediagram">
+      <Parameter Name="diagramname" Mode="In" Type="String" />
+      <Parameter Name="owner_id" Mode="In" Type="Int32" />
+      <Parameter Name="version" Mode="In" Type="Int32" />
+      <Parameter Name="definition" Mode="In" Type="Binary" />
+    </FunctionImport>
+    <FunctionImport Name="sp_dropdiagram">
+      <Parameter Name="diagramname" Mode="In" Type="String" />
+      <Parameter Name="owner_id" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="sp_helpdiagramdefinition" ReturnType="Collection(EasyArchiveModel.sp_helpdiagramdefinition_Result)">
+      <Parameter Name="diagramname" Mode="In" Type="String" />
+      <Parameter Name="owner_id" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="sp_helpdiagrams" ReturnType="Collection(EasyArchiveModel.sp_helpdiagrams_Result)">
+      <Parameter Name="diagramname" Mode="In" Type="String" />
+      <Parameter Name="owner_id" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="sp_renamediagram">
+      <Parameter Name="diagramname" Mode="In" Type="String" />
+      <Parameter Name="owner_id" Mode="In" Type="Int32" />
+      <Parameter Name="new_diagramname" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="sp_upgraddiagrams" />
+    <EntitySet Name="DocFiles" EntityType="EasyArchiveModel.DocFile" />
+    <AssociationSet Name="FK_DocFiles_ArchiveFiles" Association="EasyArchiveModel.FK_DocFiles_ArchiveFiles">
+      <End Role="ArchiveFile" EntitySet="ArchiveFiles" />
+      <End Role="DocFile" EntitySet="DocFiles" />
+    </AssociationSet>
+  </EntityContainer>
+  <EntityType Name="User">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="DptId" Type="Int32" Nullable="false" />
+    <Property Name="FullName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="UserName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="UserPass" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="DeptName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="UserRole" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="AddDate" Type="DateTime" Precision="3" annotation:StoreGeneratedPattern="Computed" />
+    <NavigationProperty Name="Department" Relationship="EasyArchiveModel.FK_Users_Departments" FromRole="User" ToRole="Department" />
+    <NavigationProperty Name="Archives" Relationship="EasyArchiveModel.FK_Archive_Users" FromRole="User" ToRole="Archive" />
+  </EntityType>
+  <Association Name="FK_Users_Departments">
+    <End Type="EasyArchiveModel.Department" Role="Department" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Type="EasyArchiveModel.User" Role="User" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Department">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="User">
+        <PropertyRef Name="DptId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="Archive">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="IdUser" Type="Int32" />
+    <Property Name="UserName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="UserDept" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="ArchiveName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="ArchiveDescription" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="AddDate" Type="DateTime" Precision="3" annotation:StoreGeneratedPattern="Computed" />
+    <NavigationProperty Name="User" Relationship="EasyArchiveModel.FK_Archive_Users" FromRole="Archive" ToRole="User" />
+    <NavigationProperty Name="ArchiveFiles" Relationship="EasyArchiveModel.FK_ArchiveFiles_Archive" FromRole="Archive" ToRole="ArchiveFile" />
+  </EntityType>
+  <Association Name="FK_Archive_Users">
+    <End Type="EasyArchiveModel.User" Role="User" Multiplicity="0..1" />
+    <End Type="EasyArchiveModel.Archive" Role="Archive" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="User">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Archive">
+        <PropertyRef Name="IdUser" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="ArchiveFile">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ArchiveId" Type="Int32" />
+    <Property Name="ArchiveDept" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="ArchiveTitle" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="ArchiveNum" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="ArchiveDate" Type="DateTime" Precision="3" />
+    <Property Name="ArchiveSender" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="ArchiveReciver" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="ArchiveDetailes" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="Archive" Relationship="EasyArchiveModel.FK_ArchiveFiles_Archive" FromRole="ArchiveFile" ToRole="Archive" />
+    <NavigationProperty Name="DocFiles" Relationship="EasyArchiveModel.FK_DocFiles_ArchiveFiles" FromRole="ArchiveFile" ToRole="DocFile" />
+  </EntityType>
+  <Association Name="FK_ArchiveFiles_Archive">
+    <End Type="EasyArchiveModel.Archive" Role="Archive" Multiplicity="0..1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Type="EasyArchiveModel.ArchiveFile" Role="ArchiveFile" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Archive">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="ArchiveFile">
+        <PropertyRef Name="ArchiveId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="sysdiagram">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="String" Nullable="false" MaxLength="128" FixedLength="false" Unicode="true" />
+    <Property Name="principal_id" Type="Int32" Nullable="false" />
+    <Property Name="diagram_id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="version" Type="Int32" />
+    <Property Name="definition" Type="Binary" MaxLength="Max" FixedLength="false" />
+  </EntityType>
+  <ComplexType Name="sp_helpdiagramdefinition_Result">
+    <Property Type="Int32" Name="version" Nullable="true" />
+    <Property Type="Binary" Name="definition" Nullable="true" />
+  </ComplexType>
+  <ComplexType Name="sp_helpdiagrams_Result">
+    <Property Type="String" Name="Database" Nullable="true" MaxLength="128" />
+    <Property Type="String" Name="Name" Nullable="false" MaxLength="128" />
+    <Property Type="Int32" Name="ID" Nullable="false" />
+    <Property Type="String" Name="Owner" Nullable="true" MaxLength="128" />
+    <Property Type="Int32" Name="OwnerID" Nullable="false" />
+  </ComplexType>
+  <EntityType Name="DocFile">
+    <Key>
+      <PropertyRef Name="IDFile" />
+      <PropertyRef Name="FileName" />
+      <PropertyRef Name="IDArchiveFile" />
+    </Key>
+    <Property Name="IDFile" Type="Int32" Nullable="false" />
+    <Property Name="FileName" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="FilePath" Type="Binary" MaxLength="Max" FixedLength="false" />
+    <Property Name="FileExten" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="FileSize" Type="Double" />
+    <Property Name="AddDate" Type="DateTime" Precision="3" />
+    <Property Name="IDArchiveFile" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="ArchiveFile" Relationship="EasyArchiveModel.FK_DocFiles_ArchiveFiles" FromRole="DocFile" ToRole="ArchiveFile" />
+  </EntityType>
+  <Association Name="FK_DocFiles_ArchiveFiles">
+    <End Type="EasyArchiveModel.ArchiveFile" Role="ArchiveFile" Multiplicity="1" />
+    <End Type="EasyArchiveModel.DocFile" Role="DocFile" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ArchiveFile">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="DocFile">
+        <PropertyRef Name="IDArchiveFile" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+</Schema>

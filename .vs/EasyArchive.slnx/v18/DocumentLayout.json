@@ -1,0 +1,691 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\pages\\ucmanagmentfiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\pages\\ucmanagmentfiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|c:\\users\\lenovo\\source\\repos\\easyarchive\\easyarchive\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\messages\\frmsuccessful.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\messages\\frmsuccessful.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\messages\\frmwaiting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\messages\\frmwaiting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\messages\\frmalert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\messages\\frmalert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\pages\\ucmanagmentfiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\pages\\ucmanagmentfiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\addpage\\frmadddepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\addpage\\frmadddepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\addpage\\frmaddfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\addpage\\frmaddfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\pages\\archivecard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\pages\\archivecard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\pages\\archivecard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\pages\\archivecard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\addpage\\frmaddfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\addpage\\frmaddfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\addpage\\frmaddarchive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\addpage\\frmaddarchive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\pages\\ucuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\pages\\ucuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\pages\\ucuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\pages\\ucuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\addpage\\frmusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\addpage\\frmusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\addpage\\frmaddarchive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\addpage\\frmaddarchive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\easyarchivedataset1.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\easyarchivedataset1.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\easyarchivedataset1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\easyarchivedataset1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\easyarchivedataset1.xss||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\easyarchivedataset1.xss||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\easyarchivedataset1.xsc||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\easyarchivedataset1.xsc||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\easyarchivedataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\easyarchivedataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\pages\\ucarchive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\pages\\ucarchive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\pages\\ucarchive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\pages\\ucarchive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\db\\dbeasyarchive.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\db\\dbeasyarchive.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\db\\dbeasyarchive.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\db\\dbeasyarchive.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|EasyArchive||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lenovo\\source\\repos\\Cashir\\Cashir\\appsettings.template.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\pages\\ucuser.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\pages\\ucuser.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\addpage\\frmaddfile.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\addpage\\frmaddfile.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\pages\\ucdepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\pages\\ucdepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\pages\\ucdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\pages\\ucdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\pages\\ucdepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\pages\\ucdepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\addpage\\frmadddepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\addpage\\frmadddepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\messages\\frmwaiting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\messages\\frmwaiting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\addpage\\frmaddarchive.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\addpage\\frmaddarchive.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\addpage\\frmadddepartment.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\addpage\\frmadddepartment.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\messages\\frmalert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\messages\\frmalert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\easyarchive\\messages\\frmsuccessful.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A35B5DE-9053-4734-84A8-CF04F2A74061}|EasyArchive\\EasyArchive.csproj|solutionrelative:easyarchive\\messages\\frmsuccessful.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 232,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmSuccessful.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Messages\\FrmSuccessful.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\Messages\\FrmSuccessful.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Messages\\FrmSuccessful.cs [Design]",
+              "RelativeToolTip": "EasyArchive\\Messages\\FrmSuccessful.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T10:56:00.293Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EasyArchiveDataSet1.xss",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\EasyArchiveDataSet1.xss",
+              "RelativeDocumentMoniker": "EasyArchive\\EasyArchiveDataSet1.xss",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\EasyArchiveDataSet1.xss",
+              "RelativeToolTip": "EasyArchive\\EasyArchiveDataSet1.xss",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAQAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAANwSURBVDhPhZRPSytnFMafyUwqDQnEqMSKmXpjx7RIQhO4WhRisd1F10VcGcldtCIY0H4BQbsRP4Gu3DQKVtzUTcCQYFSqjVjQufHepBFM7sTgzCRjJzOZLoppJqn2B\u002B/iPec5z3l5/wH/w\u002BTkJF0ul78vl8sxURRLoijWmsZ7URQ3Y7FYAJqmEc0GjYRCodHZ2dnvLBbLRDqd7jg\u002BPv64UChQjRq32/2X2\u002B0Wurq63nIc9/OzhqFQ6KOpqakfent7566url91dXYhn89DLIs6XbfdDoIgoKhKZXR09FrXrZFAIGD0eDy92Wz2VaFQgM/rg8vlapYBAP64vETmbdYE4EtDc/KJXC5XK5VKtWpVQbHIIZ8voFQqged53eA4Dh\u002B4D\u002BB5HgDw7AoXFxclnuerQ0NDiEajYK9ZuFyfw9pu1enev3uHdDpdj\u002Bv2cHx8/NtwOPzj09zpdPZbrda\u002BVCqFjY0NqKoKijI2lkCSKpAkCU6nE2tra/oVdnd3f\u002BLz\u002Bb7Z39\u002BHoijIZrOgaRoejwe1Wg339/eN8v\u002BkZQ8FQcDu7i4ikQgikQgSiUSz5EVaDA0GA2w2GyiKgslkgtlsbpa8SIuh3W7HysoKBgYGEAgEEAwGmyUvQgHA8vLyT/39/Z85HA6aJEnYbDYYjUaYTCZYLBbIsoz5\u002BXnIsoxEIoFoNKozIUkSRuM/h0UBgN/v/5ogiNcsy4JlWQBAPp9HKpWCpmn1wpGREdA0XZ8DQHt7O2iahtfrLQO4JADg8PAweXJy8joej7cUAEC1WgXLslhaWoIsyzg4OKjnenp6HgcHB\u002B9pmr7KZDIRymw2WwwGgwEAvF4vwuEwAKBSqVRIkiTb2traisViPT42Nga/369omiZJkqTVarUcgMPz8/NfJiYmfqVisVjS4XB8mkwm610BYGFhYW54ePirYDD4RpcAoGnabw8PD3MzMzPlTCYjA6g8Pj7yAEC5XK4vtra2tLOzM6iqis3NTUxPTyOXy/3JMMwAy7LY3t6GIAjY29uDoijo6OgQV1dXfz86OqoKgqBrZgCA09NT3N7e4u7uDslkEqqq1gUcxyEej0OWZVxcXODm5gaFQkHb2dlpMcOTocPhAMMwYBgGfX19IIh/n7jZbK7nGIZBZ2dnY30LFACEw\u002BFnP1qPx0Osr6/rYs33sJG/AYSnjqm2fnOXAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-19T15:58:15.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EasyArchiveDataSet1.xsc",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\EasyArchiveDataSet1.xsc",
+              "RelativeDocumentMoniker": "EasyArchive\\EasyArchiveDataSet1.xsc",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\EasyArchiveDataSet1.xsc",
+              "RelativeToolTip": "EasyArchive\\EasyArchiveDataSet1.xsc",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001612|",
+              "WhenOpened": "2026-06-19T15:58:12.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EasyArchiveDataSet1.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\EasyArchiveDataSet1.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\EasyArchiveDataSet1.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\EasyArchiveDataSet1.cs",
+              "RelativeToolTip": "EasyArchive\\EasyArchiveDataSet1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T15:56:53.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "appsettings.template.json",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\Cashir\\Cashir\\appsettings.template.json",
+              "RelativeDocumentMoniker": "..\\Cashir\\Cashir\\appsettings.template.json",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\Cashir\\Cashir\\appsettings.template.json",
+              "RelativeToolTip": "..\\Cashir\\Cashir\\appsettings.template.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-14T10:02:10.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FrmAddFile.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\AddPage\\FrmAddFile.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\AddPage\\FrmAddFile.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\AddPage\\FrmAddFile.cs [Design]",
+              "RelativeToolTip": "EasyArchive\\AddPage\\FrmAddFile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T12:07:29.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FrmAddFile.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\AddPage\\FrmAddFile.Designer.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\AddPage\\FrmAddFile.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\AddPage\\FrmAddFile.Designer.cs",
+              "RelativeToolTip": "EasyArchive\\AddPage\\FrmAddFile.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T12:07:12.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FrmAddFile.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\AddPage\\FrmAddFile.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\AddPage\\FrmAddFile.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\AddPage\\FrmAddFile.cs",
+              "RelativeToolTip": "EasyArchive\\AddPage\\FrmAddFile.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAtwFIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T12:07:02.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UCManagmentFiles.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\UCManagmentFiles.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\Pages\\UCManagmentFiles.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\UCManagmentFiles.cs",
+              "RelativeToolTip": "EasyArchive\\Pages\\UCManagmentFiles.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwE8AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:52:00.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UCManagmentFiles.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\UCManagmentFiles.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\Pages\\UCManagmentFiles.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\UCManagmentFiles.cs [Design]",
+              "RelativeToolTip": "EasyArchive\\Pages\\UCManagmentFiles.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:25:17.644Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EasyArchiveDataSet1.xsd",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\EasyArchiveDataSet1.xsd",
+              "RelativeDocumentMoniker": "EasyArchive\\EasyArchiveDataSet1.xsd",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\EasyArchiveDataSet1.xsd",
+              "RelativeToolTip": "EasyArchive\\EasyArchiveDataSet1.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2026-04-01T10:10:31.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EasyArchiveDataSet.xsd",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\EasyArchiveDataSet.xsd",
+              "RelativeDocumentMoniker": "EasyArchive\\EasyArchiveDataSet.xsd",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\EasyArchiveDataSet.xsd",
+              "RelativeToolTip": "EasyArchive\\EasyArchiveDataSet.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2026-04-01T10:10:27.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\packages.config",
+              "RelativeDocumentMoniker": "EasyArchive\\packages.config",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\packages.config",
+              "RelativeToolTip": "EasyArchive\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-01T08:44:38.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\FrmLogin.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\FrmLogin.cs",
+              "RelativeToolTip": "EasyArchive\\FrmLogin.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAA4wC4AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T21:37:56.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmLogin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\FrmLogin.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\FrmLogin.cs [Design]",
+              "RelativeToolTip": "EasyArchive\\FrmLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T21:21:15.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FrmAddArchive.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\AddPage\\FrmAddArchive.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\AddPage\\FrmAddArchive.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\AddPage\\FrmAddArchive.cs [Design]",
+              "RelativeToolTip": "EasyArchive\\AddPage\\FrmAddArchive.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T12:24:11.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ArchiveCard.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\ArchiveCard.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\Pages\\ArchiveCard.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\ArchiveCard.cs",
+              "RelativeToolTip": "EasyArchive\\Pages\\ArchiveCard.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAACwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T09:33:31.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "EasyArchive",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\EasyArchive.csproj",
+              "RelativeDocumentMoniker": "EasyArchive\\EasyArchive.csproj",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\EasyArchive.csproj",
+              "RelativeToolTip": "EasyArchive\\EasyArchive.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-29T11:44:09.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "FrmAddArchive.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\AddPage\\FrmAddArchive.Designer.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\AddPage\\FrmAddArchive.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\AddPage\\FrmAddArchive.Designer.cs",
+              "RelativeToolTip": "EasyArchive\\AddPage\\FrmAddArchive.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T09:51:12.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FrmAddArchive.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\AddPage\\FrmAddArchive.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\AddPage\\FrmAddArchive.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\AddPage\\FrmAddArchive.cs",
+              "RelativeToolTip": "EasyArchive\\AddPage\\FrmAddArchive.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAIwFMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T09:50:54.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "FrmMain.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\FrmMain.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\FrmMain.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\FrmMain.cs",
+              "RelativeToolTip": "EasyArchive\\FrmMain.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAswC0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T18:19:48.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UCArchive.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\UCArchive.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\Pages\\UCArchive.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\UCArchive.cs",
+              "RelativeToolTip": "EasyArchive\\Pages\\UCArchive.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAuwGcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T18:15:26.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UCArchive.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\UCArchive.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\Pages\\UCArchive.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\UCArchive.cs [Design]",
+              "RelativeToolTip": "EasyArchive\\Pages\\UCArchive.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T18:03:11.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ArchiveCard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\ArchiveCard.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\Pages\\ArchiveCard.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\ArchiveCard.cs [Design]",
+              "RelativeToolTip": "EasyArchive\\Pages\\ArchiveCard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T17:57:07.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FrmUsers.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\AddPage\\FrmUsers.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\AddPage\\FrmUsers.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\AddPage\\FrmUsers.cs [Design]",
+              "RelativeToolTip": "EasyArchive\\AddPage\\FrmUsers.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T20:23:47.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UCUser.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\UCUser.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\Pages\\UCUser.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\UCUser.cs [Design]",
+              "RelativeToolTip": "EasyArchive\\Pages\\UCUser.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T19:57:27.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UCUser.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\UCUser.Designer.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\Pages\\UCUser.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\UCUser.Designer.cs",
+              "RelativeToolTip": "EasyArchive\\Pages\\UCUser.Designer.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAewJQBAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T19:57:19.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UCUser.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\UCUser.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\Pages\\UCUser.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\UCUser.cs",
+              "RelativeToolTip": "EasyArchive\\Pages\\UCUser.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwDUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T19:56:15.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "FrmAlert.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Messages\\FrmAlert.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\Messages\\FrmAlert.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Messages\\FrmAlert.cs",
+              "RelativeToolTip": "EasyArchive\\Messages\\FrmAlert.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAjwBoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T11:57:41.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmAlert.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Messages\\FrmAlert.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\Messages\\FrmAlert.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Messages\\FrmAlert.cs [Design]",
+              "RelativeToolTip": "EasyArchive\\Messages\\FrmAlert.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T11:55:02.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "FrmSuccessful.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Messages\\FrmSuccessful.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\Messages\\FrmSuccessful.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Messages\\FrmSuccessful.cs",
+              "RelativeToolTip": "EasyArchive\\Messages\\FrmSuccessful.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T11:38:51.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "FrmWaiting.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Messages\\FrmWaiting.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\Messages\\FrmWaiting.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Messages\\FrmWaiting.cs",
+              "RelativeToolTip": "EasyArchive\\Messages\\FrmWaiting.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T10:37:29.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmWaiting.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Messages\\FrmWaiting.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\Messages\\FrmWaiting.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Messages\\FrmWaiting.cs [Design]",
+              "RelativeToolTip": "EasyArchive\\Messages\\FrmWaiting.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T10:31:17.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "FrmAddDepartment.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\AddPage\\FrmAddDepartment.Designer.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\AddPage\\FrmAddDepartment.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\AddPage\\FrmAddDepartment.Designer.cs",
+              "RelativeToolTip": "EasyArchive\\AddPage\\FrmAddDepartment.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T19:10:48.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "FrmAddDepartment.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\AddPage\\FrmAddDepartment.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\AddPage\\FrmAddDepartment.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\AddPage\\FrmAddDepartment.cs",
+              "RelativeToolTip": "EasyArchive\\AddPage\\FrmAddDepartment.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowEoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T18:26:14.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UCDepartment.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\UCDepartment.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\Pages\\UCDepartment.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\UCDepartment.cs",
+              "RelativeToolTip": "EasyArchive\\Pages\\UCDepartment.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAADgv2YAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T18:05:46.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DBEasyArchive.Context.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\DB\\DBEasyArchive.Context.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\DB\\DBEasyArchive.Context.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\DB\\DBEasyArchive.Context.cs",
+              "RelativeToolTip": "EasyArchive\\DB\\DBEasyArchive.Context.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAxwBEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T22:36:54.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DBEasyArchive.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\DB\\DBEasyArchive.edmx",
+              "RelativeDocumentMoniker": "EasyArchive\\DB\\DBEasyArchive.edmx",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\DB\\DBEasyArchive.edmx [Diagram1]",
+              "RelativeToolTip": "EasyArchive\\DB\\DBEasyArchive.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-03-21T22:32:54.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FrmAddDepartment.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\AddPage\\FrmAddDepartment.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\AddPage\\FrmAddDepartment.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\AddPage\\FrmAddDepartment.cs [Design]",
+              "RelativeToolTip": "EasyArchive\\AddPage\\FrmAddDepartment.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T21:51:16.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UCDepartment.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\UCDepartment.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\Pages\\UCDepartment.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\UCDepartment.cs [Design]",
+              "RelativeToolTip": "EasyArchive\\Pages\\UCDepartment.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T21:38:00.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UCDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\UCDashboard.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\Pages\\UCDashboard.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Pages\\UCDashboard.cs [Design]",
+              "RelativeToolTip": "EasyArchive\\Pages\\UCDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T20:09:09.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Program.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\Program.cs",
+              "RelativeToolTip": "EasyArchive\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T13:51:52.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\FrmMain.cs",
+              "RelativeDocumentMoniker": "EasyArchive\\FrmMain.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\EasyArchive\\EasyArchive\\FrmMain.cs [Design]",
+              "RelativeToolTip": "EasyArchive\\FrmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T13:51:50.302Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
